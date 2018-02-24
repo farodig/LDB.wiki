@@ -15,7 +15,7 @@ class Test : LTable
 
 3. Create database context and inherit from LContext
 ```csharp
-public class MyJsonContext : LContext
+class MyJsonContext : LContext
 {
     public DbSet<Test> Tests { get; set; }
 }
