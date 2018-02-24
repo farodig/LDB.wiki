@@ -23,7 +23,7 @@ class MyContext : LContext
 
 4. Use it ;)
 ```csharp
-using (var db = new MyJsonContext())
+using (var db = new MyContext())
 {
     var maxValue = db.Tests.Max(a => (int?)a.Code) ?? 0;
 
