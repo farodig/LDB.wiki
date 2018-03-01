@@ -1,6 +1,6 @@
 # Local Data Base
 ## Installation
-Not ready yet. But you can compile and use LDB.Linq
+PM> Install-Package LDB.Linq -Version 1.0.0
 ## How to use
 1. Add LDB.Linq to your project
 
